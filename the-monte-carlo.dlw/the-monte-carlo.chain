@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 2002
+slug  : the-monte-carlo
+seal  : 7ec10b7f89518c200d88187d462b60000c5369b33be0080733e601b50c1504db
+prev  : fe67aa3b5f5c9ccbd64792b313d75b287dd48f262f973523c723e8f6c3273551
+link  : c308c95272a3498353eaca7a50307856bb36ff8cdbb2dca31fd4c7ea0047d1f9
+head  : f804f244136c592a13f4951b557631660d6a4c6d7ff84bc2cbfde956c7535b43
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
